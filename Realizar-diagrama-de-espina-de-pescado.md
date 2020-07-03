@@ -1,0 +1,1 @@
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Diagrama%20de%20espina%20de%20pescado.png)
