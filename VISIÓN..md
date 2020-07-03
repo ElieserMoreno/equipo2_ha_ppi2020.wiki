@@ -1,2 +1,0 @@
-
-Es un servicio para los estudiantes que necesitan el tiquete estudiantil y por lo pocos cupos y requerimientos que esto posee y por esto muchos se quedan sin ello, se llama tiquete estudiantil, es una plataforma móvil que permitirá que cada estudiante pueda disfrutar del tiquete por medios de códigos QR a diferencia de que los estudiantes tengan que esperar varias semanas para ser beneficiarios a ello, nuestro producto ahorra el uso del papel y con ello la talada de árboles. 
