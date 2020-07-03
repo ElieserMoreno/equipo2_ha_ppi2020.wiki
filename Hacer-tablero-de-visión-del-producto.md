@@ -1,0 +1,1 @@
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Cuadro%20de%20visi%C3%B3n%20del%20proyecto.png)
