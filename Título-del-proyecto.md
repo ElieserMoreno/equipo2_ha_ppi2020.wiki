@@ -1,1 +1,1 @@
-![](Titulo.png)![Titulo de el proyecto](Titulo.png)![](file:///C:/Users/Elia/Downloads/Titulo.png)
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Titulo.png)
