@@ -1,0 +1,1 @@
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Declarar%20la%20situaci%C3%B3n%20del%20problema.png)
