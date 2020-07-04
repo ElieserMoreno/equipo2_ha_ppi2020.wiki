@@ -1,1 +1,1 @@
-![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/interesados1.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/interesados.png)
+(https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/interesados.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/interesados2.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/interesados1.png)![]
