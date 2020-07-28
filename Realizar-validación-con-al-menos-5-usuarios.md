@@ -1,1 +1,1 @@
-![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/cuadrante2.png)
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/cuadrante2.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/cuadrante2.1.png)
