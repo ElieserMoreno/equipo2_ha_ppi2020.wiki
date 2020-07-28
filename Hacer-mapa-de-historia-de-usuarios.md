@@ -1,1 +1,1 @@
-![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Cmap-0.jpg)
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuario.png)
