@@ -1,1 +1,1 @@
-![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/criterios2.1.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/criterios2.2.png)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/criterios2.3.png)
+.
