@@ -1,1 +1,2 @@
-![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2011.P![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2012.PNG)N![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2013.PNG![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2014.PNG))G)
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Captura%2011.PNG)
+![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Captura%2012.PNG)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Captura%2013.PNG)![](https://github.com/ElieserMoreno/equipo2_ha_ppi2020/blob/master/Captura%2014.PNG)
