@@ -1,1 +1,1 @@
-bb
+![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2011.P![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2012.PNG)N![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2013.PNG![](https://raw.githubusercontent.com/ElieserMoreno/equipo2_ha_ppi2020/master/Captura%2014.PNG))G)
